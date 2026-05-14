@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Mahmoud Gad</h1>
   <p><strong>Data Analyst | CS Student at Helwan National University</strong></p>
-  <p>Trained via NTI & DEPI – Microsoft Data Engineer Track</p>
+  <p>Trained via NTI - Data Analytics Track & DEPI – Microsoft Data Engineer Track</p>
 
   <a href="https://www.linkedin.com/in/mahmoud-gad/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
